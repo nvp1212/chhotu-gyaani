@@ -32,9 +32,9 @@
   ],
   "voice": {
     "edge_voice": "hi-IN-SwaraNeural",
-    "rate": "-12%",
+    "rate": "-5%",
     "pitch": "-2Hz",
-    "pause_s": 0.6,
+    "pause_s": 0.45,
     "narrator": "a loving, gentle mother telling a bedtime story: warm, smiling, calm, never loud"
   },
   "music": {
