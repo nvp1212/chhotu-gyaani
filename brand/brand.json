@@ -1,0 +1,21 @@
+{
+  "name": "TechBhai AI",
+  "handle": "@techbhai.ai",
+  "logo_text": "TB",
+  "tagline": "AI + Coding, Hinglish mein. Roz 3 Reels.",
+  "colors": {
+    "bg": "#0B0F1F",
+    "bg2": "#1A1040",
+    "accent": "#00E5A8",
+    "accent2": "#FFC94D",
+    "text": "#FFFFFF",
+    "sub": "#FFE66D"
+  },
+  "pillars": [
+    "AI tools & prompts (ChatGPT, Claude, Gemini)",
+    "Tech news explained in 30 sec",
+    "Java & coding interview tips",
+    "AWS & cloud basics",
+    "AI side-income & productivity"
+  ]
+}

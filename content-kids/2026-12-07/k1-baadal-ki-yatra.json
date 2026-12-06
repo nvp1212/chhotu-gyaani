@@ -1,0 +1,86 @@
+{
+  "brand": "chhotugyaani",
+  "id": "k1-baadal-ki-yatra",
+  "slot": "19:30",
+  "pillar": "Kyun? Kaise?",
+  "cover_title": "बारिश कैसे बनती है?\n*Water Cycle*",
+  "cover_art": [
+    "🌧️",
+    "☁️"
+  ],
+  "hook": {
+    "art": [
+      "💧"
+    ],
+    "show": "एक छोटी सी *drop*\nकी बड़ी यात्रा!",
+    "say": "मेरे प्यारे बच्चों... आज मैं आपको सुनाऊँगी एक छोटी सी पानी की बूंद, Tipu, की बड़ी प्यारी यात्रा!"
+  },
+  "scenes": [
+    {
+      "tag": "Kahani",
+      "art": [
+        "🌊",
+        "💧"
+      ],
+      "show": "Tipu *river* में\nमस्ती कर रहा था",
+      "say": "एक दिन, Tipu नदी में अपने दोस्तों के साथ... छप-छप करके खेल रहा था।"
+    },
+    {
+      "tag": "Kahani",
+      "art": [
+        "☀️",
+        "💨"
+      ],
+      "show": "*Sun* की गर्मी से\nTipu ऊपर उड़ा!",
+      "say": "फिर पता है क्या हुआ? सूरज मामा निकले! गर्मी से Tipu हल्का हो गया... और भाप बनकर ऊपर, ऊपर उड़ने लगा!"
+    },
+    {
+      "tag": "Kahani",
+      "art": [
+        "☁️",
+        "💧",
+        "💧"
+      ],
+      "show": "ठंड में सब बूंदें मिलकर\nबनीं *Cloud*",
+      "say": "आसमान में थोड़ी ठंड थी। वहाँ Tipu जैसी बहुत सारी बूंदें मिलीं... और सब मिलकर बन गईं, एक बड़ा सा बादल!"
+    },
+    {
+      "tag": "Kahani",
+      "art": [
+        "🌧️",
+        "🌱"
+      ],
+      "show": "बादल भारी हुआ...\nऔर *Rain*!",
+      "say": "बादल इतना भारी हो गया, कि बूंदें टप-टप नीचे गिरने लगीं। और Tipu वापस आया... एक छोटे से पौधे को पानी पिलाने। अरे वाह!"
+    }
+  ],
+  "learning": {
+    "art": [
+      "🔄"
+    ],
+    "show": "*Water Cycle*\nपानी → भाप → बादल → बारिश",
+    "say": "तो बच्चों, आज का ज्ञान... पानी गर्मी से भाप बनता है, ठंड में बादल बनता है, और बारिश बनकर वापस आता है। इसे English में कहते हैं... Water Cycle! शाबाश!"
+  },
+  "cta": {
+    "art": [
+      "⭐"
+    ],
+    "show": "रोज़ एक नई कहानी\n*@chhotu.gyaani*",
+    "say": "कहानी अच्छी लगी ना? कल फिर मिलेंगे, एक नई कहानी के साथ। ढेर सारा प्यार!"
+  },
+  "caption": "Tipu बूंद की बड़ी यात्रा 💧☁️🌧️\nHow does rain form? A fun Water Cycle story for kids.\n\nआज का ज्ञान: Water Cycle 🔄\nपानी → भाप (गर्मी से) → बादल (ठंड में) → बारिश 🌧️\n\nबच्चे से पूछिए: \"बारिश का पानी पहले कहाँ था?\" 🤔\nComment में उनका जवाब लिखिए! 👇\n\n(AI voiceover)",
+  "hashtags": [
+    "#kidsstories",
+    "#hindistories",
+    "#kidslearning",
+    "#watercycle",
+    "#scienceforkids",
+    "#bedtimestories",
+    "#parentingindia",
+    "#hindikahani",
+    "#chhotugyaani"
+  ],
+  "fact_check": [
+    "Water cycle: evaporation (heat), condensation (cooling into clouds), precipitation. Simplified for ages 4-8; accurate."
+  ]
+}

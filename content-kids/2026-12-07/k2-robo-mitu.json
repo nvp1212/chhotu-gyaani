@@ -1,0 +1,88 @@
+{
+  "brand": "chhotugyaani",
+  "id": "k2-robo-mitu",
+  "slot": "19:30",
+  "pillar": "Tech for kids",
+  "cover_title": "Robo Mitu ne\nkaise seekha?",
+  "cover_art": [
+    "🤖",
+    "🍎"
+  ],
+  "hook": {
+    "art": [
+      "🤖"
+    ],
+    "show": "Robot bhi\n*galti* karta hai?",
+    "say": "Kya robot bhi galti karta hai? Chalo, Robo Mitu se milte hain!"
+  },
+  "scenes": [
+    {
+      "tag": "Kahani",
+      "art": [
+        "👧",
+        "🤖"
+      ],
+      "show": "Riya ka naya dost:\n*Robo Mitu*",
+      "say": "Riya ke ghar aaya ek naya robot, Mitu. Par Mitu ko kuch bhi pata nahi tha."
+    },
+    {
+      "tag": "Kahani",
+      "art": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "show": "Riya ne dikhaye\n*bahut saare* seb",
+      "say": "Riya ne Mitu ko bahut saare seb dikhaye. Ye seb hai, ye bhi seb hai, ye bhi seb!"
+    },
+    {
+      "tag": "Kahani",
+      "art": [
+        "🍅",
+        "🤖"
+      ],
+      "show": "Mitu: \"Ye bhi *seb* hai!\"\nRiya: \"Nahi, tamatar!\"",
+      "say": "Phir Mitu ne laal tamatar dekha aur bola, ye seb hai! Riya hasne lagi. Nahi Mitu, ye tamatar hai."
+    },
+    {
+      "tag": "Kahani",
+      "art": [
+        "🍅",
+        "🍎",
+        "✅"
+      ],
+      "show": "Mitu ne *aur examples*\ndekh kar seekh liya",
+      "say": "Riya ne Mitu ko tamatar bhi dikhaye. Ab Mitu dono mein farak pehchaan leta hai!"
+    }
+  ],
+  "learning": {
+    "art": [
+      "🧠"
+    ],
+    "show": "*AI* examples dekh kar seekhta hai\nIsliye kabhi *galti* bhi karta hai",
+    "say": "Aaj ka gyaan: AI, matlab computer ka dimaag, bahut saare examples dekh kar seekhta hai. Isliye wo kabhi kabhi galti bhi karta hai. Hamesha kisi bade se check karo!"
+  },
+  "cta": {
+    "art": [
+      "⭐"
+    ],
+    "show": "Roz ek nayi kahani\n*@chhotu.gyaani*",
+    "say": "Aapke bachche ko Mitu kaisa laga? Follow kijiye, kal milenge nayi kahani ke saath!"
+  },
+  "caption": "Robo Mitu ne seb aur tamatar mein farak kaise seekha? 🤖🍎🍅\n\nAaj ka gyaan: AI examples dekh kar seekhta hai. Kam examples = galti ho sakti hai. Isliye AI ka jawab hamesha kisi bade se check karo ✅\n\nBachche se poochhiye: \"Mitu ne galti kyun ki?\" Comment mein batayiye 👇\n\n(AI voiceover)",
+  "hashtags": [
+    "#kidsstories",
+    "#aiforkids",
+    "#hindistories",
+    "#kidslearning",
+    "#techforkids",
+    "#bedtimestories",
+    "#parentingindia",
+    "#stemforkids",
+    "#kahani",
+    "#chhotugyaani"
+  ],
+  "fact_check": [
+    "Simplified description of supervised learning from labelled examples; mistakes from too few/unrepresentative examples. Accurate for ages 5-10."
+  ]
+}

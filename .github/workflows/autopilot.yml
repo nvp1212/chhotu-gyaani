@@ -1,0 +1,68 @@
+# Chhotu Gyaani autopilot (free). Renders each story with the free Swara voice and our own
+# lullaby, then posts it at its calendar time. Instagram keys go in Settings > Secrets > Actions.
+name: autopilot
+on:
+  schedule:
+    - cron: "5 2 * * *"     # 07:35 IST
+    - cron: "5 11 * * *"    # 16:35 IST
+    - cron: "5 14 * * *"    # 19:35 IST
+    - cron: "30 3 * * 1"    # Mon 09:00 IST weekly report
+  workflow_dispatch:
+    inputs:
+      job: {description: "preview | publish | report", required: true, default: preview}
+      story: {description: "for preview: path to a story JSON", required: false,
+              default: "content-kids/2026-12-07/k1-baadal-ki-yatra.json"}
+
+permissions:
+  contents: write
+
+concurrency: autopilot
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      KIDS_IG_USER_ID: ${{ secrets.KIDS_IG_USER_ID }}
+      KIDS_IG_ACCESS_TOKEN: ${{ secrets.KIDS_IG_ACCESS_TOKEN }}
+      GRAPH_HOST: ${{ vars.GRAPH_HOST || 'graph.instagram.com' }}
+      GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v23.0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install free tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg espeak-ng fonts-inter fonts-noto-core fonts-noto-color-emoji fonts-dejavu-core libraqm0
+          pip install -q requests pillow numpy edge-tts
+          python3 engine/make_music.py brand/chhotugyaani-music.mp3
+      - name: Pick job
+        id: pick
+        run: |
+          J="${{ github.event.inputs.job }}"
+          if [ -z "$J" ]; then
+            if [ "${{ github.event.schedule }}" = "30 3 * * 1" ]; then J=report; else J=publish; fi
+          fi
+          echo "job=$J" >> "$GITHUB_OUTPUT"
+      - name: Preview one story
+        if: steps.pick.outputs.job == 'preview'
+        run: python3 engine/make_reel.py "${{ github.event.inputs.story }}"
+      - uses: actions/upload-artifact@v4
+        if: steps.pick.outputs.job == 'preview'
+        with:
+          name: preview
+          path: content-kids/**/reel.mp4
+      - name: Publish due stories
+        if: steps.pick.outputs.job == 'publish'
+        run: cd engine && python3 publish_instagram.py due
+      - name: Weekly report
+        if: steps.pick.outputs.job == 'report' && env.KIDS_IG_USER_ID != ''
+        run: cd engine && IG_USER_ID=$KIDS_IG_USER_ID IG_ACCESS_TOKEN=$KIDS_IG_ACCESS_TOKEN python3 weekly_report.py
+      - name: Save state
+        if: steps.pick.outputs.job != 'preview'
+        run: |
+          git config user.name "chhotu-gyaani-bot"
+          git config user.email "chhotu-gyaani-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "autopilot: ${{ steps.pick.outputs.job }}"
+          git push
