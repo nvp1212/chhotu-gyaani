@@ -58,7 +58,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view media >/dev/null 2>&1 || gh release create media --title "Chhotu Gyaani videos" --notes "Rendered episodes for scheduling."
+          have=$(gh release view media --json assets --jq '.assets[].name')
           for f in $(python3 -c "import csv; [print(r['reel_id']) for r in csv.DictReader(open('calendar.csv')) if r['status']=='ready']"); do
+            if echo "$have" | grep -qx "$f.mp4"; then echo "already exported $f"; continue; fi
             j=$(ls content-kids/*/"$f".json | head -1)
             python3 engine/make_reel.py "$j"
             d="${j%.json}"

@@ -234,6 +234,52 @@ def emoji_art(img, chars, cx, cy, size):
         x += gap
 
 
+def kids_layers(scene, idx, total, kind):
+    """Split a kids scene into a sky/ground base and a text overlay for animation."""
+    base = background()
+    d = ImageDraw.Draw(base)
+    d.rectangle([0, H - 420, W, H], fill=(126, 200, 80))
+    d.ellipse([-200, H - 520, W + 200, H - 300], fill=(126, 200, 80))
+    if any(c in "".join(scene.get("art", [])) for c in "🌙🦉😴"):   # night scenes
+        for y in range(0, H - 420):
+            t = y / (H - 420)
+            d.line([(0, y), (W, y)], fill=(int(30 + 40 * t), int(40 + 50 * t), int(90 + 60 * t)))
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    hf = ImageFont.truetype(FONT_BOLD, 40)
+    od.rounded_rectangle([60, 100, 60 + od.textlength(BRAND["name"], font=hf) + 60, 180], radius=40, fill=C["accent"])
+    od.text((90, 140), BRAND["name"], font=hf, fill=(255, 255, 255), anchor="lm")
+    if scene.get("tag"):
+        tf = ImageFont.truetype(FONT_BOLD, 34)
+        tw = od.textlength(scene["tag"].upper(), font=tf)
+        od.rounded_rectangle([W - 60 - tw - 48, 105, W - 60, 175], radius=35, fill=C["accent2"])
+        od.text((W - 60 - tw / 2 - 24, 140), scene["tag"].upper(), font=tf, fill=C["text"], anchor="mm")
+    learn = kind == "learn"
+    card = (70, 880, W - 70, 1250)
+    od.rounded_rectangle(card, radius=50, fill=(255, 249, 196) if learn else (255, 255, 255),
+                         outline=C["accent"] if learn else None, width=8 if learn else 0)
+    draw_center(od, scene.get("show", ""), FONT_BOLD, (card[0] + 50, card[1] + 40, card[2] - 50, card[3] - 40),
+                C["text"], 100, highlight=C["accent"])
+    say = scene["say"]
+    sf, slines, slh = fit_text(od, say, FONT_SEMI, W - 180, 300, 50, 32)
+    box_h = slh * len(slines) + 56
+    y0 = 1310
+    od.rounded_rectangle([60, y0, W - 60, y0 + box_h], radius=30, fill=(43, 45, 66))
+    y = y0 + 28
+    for line in slines:
+        mdraw_center(od, W // 2, y, line, FONT_SEMI, sf.size, (255, 255, 255))
+        y += slh
+    od.rounded_rectangle([60, H - 120, W - 60, H - 104], radius=8, fill=(255, 255, 255))
+    od.rounded_rectangle([60, H - 120, 60 + int((W - 120) * (idx + 1) / total), H - 104], radius=8, fill=C["accent"])
+    f = ImageFont.truetype(FONT_EMOJI, 109)
+    tiles = []
+    for ch in scene.get("art", ["📖"]):
+        tile = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+        ImageDraw.Draw(tile).text((80, 80), ch, font=f, embedded_color=True, anchor="mm")
+        tiles.append(tile.resize((300, 300), Image.LANCZOS))
+    return base, ov, tiles
+
+
 def kids_frame(scene, idx, total, out_png, kind):
     img = background()
     d = ImageDraw.Draw(img)
@@ -361,6 +407,14 @@ def build(script_path):
         tts(sc.get("voice", sc["say"]), wav)
         pause = BRAND.get("voice", {}).get("pause_s", 0.35)  # storyteller breath between lines
         dur = duration(wav) + pause
+        if BRAND.get("style") == "kids" and BRAND.get("animated", True):
+            import cartoon
+            base, ov, tiles = kids_layers(sc, i, len(scenes), sc.get("_kind", "body"))
+            cartoon.animate_scene(base, ov, tiles, sc, wav, dur, mp4, W, H, pause=pause)
+            segs.append(mp4)
+            srt.append(f"{i + 1}\n{srt_time(t)} --> {srt_time(t + dur)}\n{sc['say']}\n")
+            t += dur
+            continue
         frame(sc, i, len(scenes), png, sc.get("_kind", "body"))
         # gentle push-in so the frame is never static
         run(["ffmpeg", "-y", "-loop", "1", "-i", str(png), "-i", str(wav),

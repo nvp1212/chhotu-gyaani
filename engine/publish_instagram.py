@@ -124,6 +124,8 @@ def due(dry_run=False):
         brand = row.get("brand") or "brand"
         when = dt.datetime.fromisoformat(f"{row['date']}T{row['time']}").replace(tzinfo=IST)
         found = sorted((ROOT / BRANDS[brand][0]).glob(f"*/{row['reel_id']}.json"))
+        if row["reel_id"].startswith("L"):   # long YouTube stories are not Reels
+            continue
         if row["status"] != "ready" or when > now or not found:
             if row["status"] == "ready" and not found:
                 print(f"WARN {row['reel_id']}: story file not found")
