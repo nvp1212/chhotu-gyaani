@@ -1,0 +1,85 @@
+{
+  "brand": "chhotugyaani",
+  "id": "k8-brush-do-baar",
+  "pillar": "Achhi Aadat",
+  "cover_title": "दाँतों के दुश्मन कीटाणु!\n*Brush twice a day*",
+  "cover_art": [
+    "🪥",
+    "😁"
+  ],
+  "hook": {
+    "art": [
+      "🦷"
+    ],
+    "show": "Chhotu के दाँत में\n*ouch!* क्यों?",
+    "say": "बच्चों, आज Chhotu के दाँत में हल्का सा दर्द हुआ। पता है क्यों?"
+  },
+  "scenes": [
+    {
+      "art": [
+        "🍬",
+        "🧒"
+      ],
+      "show": "रात को *candy* खाई\nऔर brush भूल गया",
+      "say": "रात को Chhotu ने candy खाई... और brush किए बिना सो गया।",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🦠",
+        "🦷"
+      ],
+      "show": "छोटे-छोटे *germs*\nने की पार्टी!",
+      "say": "तो छोटे-छोटे कीटाणु दाँतों पर पार्टी करने लगे। उन्हें मीठा बहुत पसंद है!",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "👩",
+        "🪥"
+      ],
+      "show": "मम्मी: \"*Brush* करो\nसुबह और रात\"",
+      "say": "मम्मी ने प्यार से कहा, सुबह उठकर और रात को सोने से पहले, दोनों बार brush करो।",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "😁",
+        "✨"
+      ],
+      "show": "अब Chhotu के दाँत\n*shiny* और strong!",
+      "say": "अब Chhotu रोज़ दो बार brush करता है। देखो, उसकी smile कितनी चमकदार है!",
+      "tag": "Kahani"
+    }
+  ],
+  "learning": {
+    "art": [
+      "🪥"
+    ],
+    "show": "*Brush twice a day*\nदिन में दो बार ब्रश",
+    "say": "आज का ज्ञान: दिन में दो बार brush करो, सुबह और रात। English में, Brush twice a day!",
+    "tag": "Aaj ka Gyaan"
+  },
+  "cta": {
+    "art": [
+      "⭐"
+    ],
+    "show": "रोज़ एक नई कहानी\n*@chhotu.gyaani*",
+    "say": "कहानी अच्छी लगी ना? Follow कीजिए, कल फिर मिलेंगे। ढेर सारा प्यार!"
+  },
+  "caption": "दाँतों के दुश्मन कीटाणु से कैसे बचें? 🪥😁\nA fun good-habit story: brush twice a day.\n\nआज का ज्ञान: Brush twice a day = दिन में दो बार ब्रश\n\nबच्चे से पूछिए: \"आज रात brush किया?\" 👇\n\n(AI voiceover)",
+  "hashtags": [
+    "#goodhabits",
+    "#dentalcareforkids",
+    "#healthyhabits",
+    "#kidsstories",
+    "#hindistories",
+    "#kidslearning",
+    "#hindikahani",
+    "#parentingindia",
+    "#chhotugyaani"
+  ],
+  "fact_check": [
+    "Brushing twice daily (morning and before bed) is standard paediatric dental advice; bacteria feed on sugar."
+  ]
+}

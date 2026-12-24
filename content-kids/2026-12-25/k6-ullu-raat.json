@@ -1,0 +1,84 @@
+{
+  "brand": "chhotugyaani",
+  "id": "k6-ullu-raat",
+  "pillar": "Jaanwar Dost",
+  "cover_title": "उल्लू रात में क्यों जागता है?\n*Owl*",
+  "cover_art": [
+    "🦉",
+    "🌙"
+  ],
+  "hook": {
+    "art": [
+      "🦉"
+    ],
+    "show": "सब सो गए...\nपर *Owl* जाग रहा है!",
+    "say": "बच्चों, रात हो गई। सब सो गए... पर एक दोस्त अभी भी जाग रहा है!"
+  },
+  "scenes": [
+    {
+      "art": [
+        "🦉",
+        "🌙"
+      ],
+      "show": "मिलो *Uloo* उल्लू से",
+      "say": "ये है Uloo, एक प्यारा सा उल्लू। Chhotu ने पूछा, तुम रात को क्यों जागते हो?",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "👀"
+      ],
+      "show": "बड़ी-बड़ी *eyes*\nअंधेरे में भी देखें",
+      "say": "Uloo बोला, मेरी बड़ी-बड़ी आँखें हल्की रोशनी में भी अच्छे से देख लेती हैं।",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🪶",
+        "🤫"
+      ],
+      "show": "पंख इतने *soft*\nकि उड़ान बिल्कुल चुप!",
+      "say": "और मेरे पंख इतने नरम हैं, कि उड़ते समय कोई आवाज़ ही नहीं आती। श्श्श...",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "☀️",
+        "😴"
+      ],
+      "show": "दिन में Uloo\n*sleep* करता है",
+      "say": "फिर सुबह होते ही Uloo आराम से सो जाता है। गुड नाइट, ओह... गुड मॉर्निंग Uloo!",
+      "tag": "Kahani"
+    }
+  ],
+  "learning": {
+    "art": [
+      "🌙"
+    ],
+    "show": "*Nocturnal*\nरात में जागने वाले जानवर",
+    "say": "आज का ज्ञान: जो जानवर रात में जागते हैं, उन्हें English में कहते हैं Nocturnal। ज़्यादातर उल्लू nocturnal होते हैं!",
+    "tag": "Aaj ka Gyaan"
+  },
+  "cta": {
+    "art": [
+      "⭐"
+    ],
+    "show": "रोज़ एक नई कहानी\n*@chhotu.gyaani*",
+    "say": "कहानी अच्छी लगी ना? Follow कीजिए, कल फिर मिलेंगे। ढेर सारा प्यार!"
+  },
+  "caption": "उल्लू रात में क्यों जागता है? 🦉🌙\nA fun animal fact story for kids: why owls stay awake at night.\n\nआज का ज्ञान: Nocturnal = रात में जागने वाले जानवर\n\nबच्चे से पूछिए: \"और कौन सा जानवर रात में जागता है?\" 👇\n\n(AI voiceover)",
+  "hashtags": [
+    "#animalfacts",
+    "#owl",
+    "#scienceforkids",
+    "#kidsstories",
+    "#hindistories",
+    "#kidslearning",
+    "#hindikahani",
+    "#parentingindia",
+    "#chhotugyaani"
+  ],
+  "fact_check": [
+    "Most owl species are nocturnal; large eyes for low light; soft feather edges make flight nearly silent."
+  ]
+}

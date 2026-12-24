@@ -110,32 +110,42 @@ def publish(reel_dir, dry_run=False):
 
 
 def due(dry_run=False):
-    """Publish every calendar row whose IST date+time has passed and is status=ready."""
+    """Queue mode: each run posts the NEXT unposted 'ready' story (one per time slot).
+
+    Dates in calendar.csv only set the order and the earliest time a story may go out,
+    so a missed slot never makes a story expire; it simply goes out at the next slot.
+    """
     now = dt.datetime.now(IST)
     published = load_state()
     with open(ROOT / "calendar.csv") as f:
         rows = list(csv.DictReader(f))
+    rows.sort(key=lambda r: (r["date"], r["time"]))
     for row in rows:
-        when = dt.datetime.fromisoformat(f"{row['date']}T{row['time']}").replace(tzinfo=IST)
         brand = row.get("brand") or "brand"
-        reel_dir = ROOT / BRANDS[brand][0] / row["date"] / row["reel_id"]
-        key = str(reel_dir.relative_to(ROOT))
-        if row["status"] != "ready" or when > now or key in published:
+        when = dt.datetime.fromisoformat(f"{row['date']}T{row['time']}").replace(tzinfo=IST)
+        found = sorted((ROOT / BRANDS[brand][0]).glob(f"*/{row['reel_id']}.json"))
+        if row["status"] != "ready" or when > now or not found:
+            if row["status"] == "ready" and not found:
+                print(f"WARN {row['reel_id']}: story file not found")
             continue
-        if now - when > dt.timedelta(hours=6):
-            print(f"skip {key}: more than 6h late, reschedule it instead of posting stale")
+        script = found[0]
+        reel_dir = script.parent / row["reel_id"]
+        key = str(reel_dir.relative_to(ROOT))
+        if key in published:
             continue
         if not (reel_dir / "reel.mp4").exists():
             from make_reel import build  # render just-in-time; videos are not stored in git
-            build(reel_dir.parent / f"{row['reel_id']}.json")
+            build(script)
+        use_account(brand)
+        if not dry_run and not (os.environ.get("IG_USER_ID") and os.environ.get("IG_ACCESS_TOKEN")):
+            print(f"rendered {key}; Instagram not connected yet, so not posted")
+            return
         try:
-            use_account(brand)
-            if not dry_run and not (os.environ.get("IG_USER_ID") and os.environ.get("IG_ACCESS_TOKEN")):
-                print(f"rendered {key}; Instagram not connected yet, so not posted")
-                continue
             publish(reel_dir, dry_run)
-        except Exception as e:  # keep going; one failure must not block the day
+        except Exception as e:
             print(f"FAIL {key}: {e}")
+        return  # one story per slot
+    print("queue empty: no ready story waiting")
 
 
 def check():

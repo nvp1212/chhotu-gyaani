@@ -1,0 +1,82 @@
+{
+  "brand": "chhotugyaani",
+  "id": "k4-paheli-kitaab",
+  "pillar": "Paheli Time",
+  "cover_title": "बूझो तो जानें!\n*Riddle Time*",
+  "cover_art": [
+    "❓",
+    "📖"
+  ],
+  "hook": {
+    "art": [
+      "❓"
+    ],
+    "show": "बूझो तो जानें!\n*Riddle* time!",
+    "say": "बच्चों, आज है पहेली का दिन! ध्यान से सुनना, और सोचना... मैं कौन हूँ?"
+  },
+  "scenes": [
+    {
+      "art": [
+        "🍃"
+      ],
+      "show": "मेरे पास *leaves* हैं...\nपर मैं पेड़ नहीं!",
+      "say": "मेरे पास पत्ते हैं... पर मैं पेड़ नहीं हूँ!",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🔤"
+      ],
+      "show": "मुझमें बहुत सारे\n*words* हैं",
+      "say": "मुझमें बहुत सारे शब्द हैं, और प्यारी प्यारी कहानियाँ भी।",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "⏳"
+      ],
+      "show": "सोचो...\n3... 2... 1...",
+      "say": "सोचो, सोचो... तीन... दो... एक...",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "📖",
+        "🎉"
+      ],
+      "show": "मैं हूँ *Book*!\nकिताब!",
+      "say": "मैं हूँ, किताब! मेरे पन्नों को भी पत्ते कहते हैं। अरे वाह, आपने सही बूझा?",
+      "tag": "Kahani"
+    }
+  ],
+  "learning": {
+    "art": [
+      "📚"
+    ],
+    "show": "*Book* = किताब\n*Page* = पन्ना",
+    "say": "आज का ज्ञान: किताब को English में कहते हैं Book, और पन्ने को कहते हैं Page। रोज़ थोड़ा पढ़ना, शाबाश!",
+    "tag": "Aaj ka Gyaan"
+  },
+  "cta": {
+    "art": [
+      "⭐"
+    ],
+    "show": "रोज़ एक नई कहानी\n*@chhotu.gyaani*",
+    "say": "कहानी अच्छी लगी ना? Follow कीजिए, कल फिर मिलेंगे। ढेर सारा प्यार!"
+  },
+  "caption": "आज की पहेली: पत्ते हैं पर पेड़ नहीं... मैं कौन? 📖\nA fun Hindi riddle for kids.\n\nआज का ज्ञान: Book = किताब, Page = पन्ना 📚\n\nबच्चे से पूछिए: \"आपकी favourite book कौन सी है?\" 👇\n\n(AI voiceover)",
+  "hashtags": [
+    "#paheli",
+    "#riddlesforkids",
+    "#englishforkids",
+    "#kidsstories",
+    "#hindistories",
+    "#kidslearning",
+    "#hindikahani",
+    "#parentingindia",
+    "#chhotugyaani"
+  ],
+  "fact_check": [
+    "Classic riddle: a book's pages are also called leaves. Vocabulary is correct."
+  ]
+}

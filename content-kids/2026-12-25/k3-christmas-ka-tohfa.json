@@ -1,0 +1,88 @@
+{
+  "brand": "chhotugyaani",
+  "id": "k3-christmas-ka-tohfa",
+  "pillar": "Bharat Darshan",
+  "cover_title": "Christmas का असली तोहफ़ा\n*Merry Christmas*",
+  "cover_art": [
+    "🎄",
+    "🎁"
+  ],
+  "hook": {
+    "art": [
+      "🎄"
+    ],
+    "show": "Christmas पर Chhotu को\nमिला एक *surprise*!",
+    "say": "मेरे प्यारे बच्चों... आज Christmas है! और Chhotu को मिलने वाला है एक प्यारा सा surprise।"
+  },
+  "scenes": [
+    {
+      "art": [
+        "🧒",
+        "🎁"
+      ],
+      "show": "Chhotu को मिले\n*two* तोहफ़े!",
+      "say": "Chhotu के पास दो तोहफ़े थे। एक लाल, और एक हरा। वो बहुत खुश था!",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "👦",
+        "😔"
+      ],
+      "show": "पड़ोस का Aman\nथोड़ा *sad* था",
+      "say": "पर पड़ोस का Aman चुपचाप बैठा था। उसके पास कोई तोहफ़ा नहीं था।",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🧒",
+        "🎁",
+        "👦"
+      ],
+      "show": "Chhotu ने दिया\nअपना एक *gift*",
+      "say": "Chhotu ने सोचा... और अपना हरा तोहफ़ा Aman को दे दिया। Aman की आँखें चमक उठीं!",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "😊",
+        "😊",
+        "🎄"
+      ],
+      "show": "दोनों की *smile*\nसबसे बड़ा तोहफ़ा!",
+      "say": "दोनों साथ हँसे, साथ खेले। Chhotu को लगा, ये तो सबसे बड़ा तोहफ़ा है!",
+      "tag": "Kahani"
+    }
+  ],
+  "learning": {
+    "art": [
+      "❤️"
+    ],
+    "show": "*Sharing is caring*\nबाँटने से खुशी बढ़ती है",
+    "say": "तो बच्चों, आज का ज्ञान... बाँटने से खुशी दोगुनी हो जाती है। English में कहते हैं, Sharing is caring! और आप सबको... Merry Christmas!",
+    "tag": "Aaj ka Gyaan"
+  },
+  "cta": {
+    "art": [
+      "⭐"
+    ],
+    "show": "रोज़ एक नई कहानी\n*@chhotu.gyaani*",
+    "say": "कहानी अच्छी लगी ना? Follow कीजिए, कल फिर मिलेंगे। ढेर सारा प्यार!"
+  },
+  "caption": "Christmas पर Chhotu ने सीखा असली तोहफ़ा 🎄🎁\nA sweet Christmas story about sharing for kids.\n\nआज का ज्ञान: Sharing is caring ❤️ बाँटने से खुशी बढ़ती है।\n\nबच्चे से पूछिए: \"आप आज किसके साथ कुछ share करोगे?\" 👇\n\nMerry Christmas! 🎅\n\n(AI voiceover)",
+  "hashtags": [
+    "#christmas",
+    "#merrychristmas",
+    "#sharingiscaring",
+    "#moralstories",
+    "#kidsstories",
+    "#hindistories",
+    "#kidslearning",
+    "#hindikahani",
+    "#parentingindia",
+    "#chhotugyaani"
+  ],
+  "fact_check": [
+    "Value story; Christmas is celebrated on 25 December. No factual claims beyond that."
+  ]
+}

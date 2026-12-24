@@ -1,0 +1,85 @@
+{
+  "brand": "chhotugyaani",
+  "id": "k5-thank-you-sorry",
+  "pillar": "English Seekho",
+  "cover_title": "Mitu की गड़बड़!\n*Thank you* या *Sorry*?",
+  "cover_art": [
+    "🤖",
+    "🙏"
+  ],
+  "hook": {
+    "art": [
+      "🤖"
+    ],
+    "show": "Mitu robot ने की\nप्यारी सी *mistake*!",
+    "say": "बच्चों, Mitu robot ने आज एक बड़ी मज़ेदार गड़बड़ कर दी!"
+  },
+  "scenes": [
+    {
+      "art": [
+        "🍪",
+        "🤖"
+      ],
+      "show": "Riya ने दिया cookie\nMitu: \"*Sorry*!\"",
+      "say": "Riya ने Mitu को cookie दिया। Mitu बोला... Sorry! Riya हँस पड़ी।",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🥛",
+        "💦"
+      ],
+      "show": "Mitu ने गिराया दूध\nMitu: \"*Thank you*!\"",
+      "say": "फिर Mitu से दूध गिर गया। और Mitu बोला... Thank you! अरे Mitu!",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "👧",
+        "🤖"
+      ],
+      "show": "Riya ने समझाया\n*कब क्या* बोलें",
+      "say": "Riya ने प्यार से समझाया। कोई कुछ दे, तो Thank you। गलती हो जाए, तो Sorry।",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🤖",
+        "✅"
+      ],
+      "show": "Mitu: \"*Thank you*, Riya!\"",
+      "say": "Mitu बोला, Thank you Riya! और दूध के लिए, Sorry! अब Mitu सब समझ गया।",
+      "tag": "Kahani"
+    }
+  ],
+  "learning": {
+    "art": [
+      "🙏"
+    ],
+    "show": "*Thank you* = धन्यवाद\n*Sorry* = माफ़ कीजिए",
+    "say": "आज का ज्ञान: कोई मदद करे तो बोलो Thank you, यानी धन्यवाद। गलती हो तो बोलो Sorry, यानी माफ़ कीजिए।",
+    "tag": "Aaj ka Gyaan"
+  },
+  "cta": {
+    "art": [
+      "⭐"
+    ],
+    "show": "रोज़ एक नई कहानी\n*@chhotu.gyaani*",
+    "say": "कहानी अच्छी लगी ना? Follow कीजिए, कल फिर मिलेंगे। ढेर सारा प्यार!"
+  },
+  "caption": "Mitu robot की मज़ेदार गड़बड़ 🤖 Thank you या Sorry?\nLearn polite English words with a fun story.\n\nआज का ज्ञान: Thank you = धन्यवाद 🙏 Sorry = माफ़ कीजिए\n\nबच्चे से पूछिए: \"आज आपने किसे Thank you बोला?\" 👇\n\n(AI voiceover)",
+  "hashtags": [
+    "#englishforkids",
+    "#goodmanners",
+    "#spokenenglish",
+    "#kidsstories",
+    "#hindistories",
+    "#kidslearning",
+    "#hindikahani",
+    "#parentingindia",
+    "#chhotugyaani"
+  ],
+  "fact_check": [
+    "Correct usage and translations of thank you and sorry."
+  ]
+}

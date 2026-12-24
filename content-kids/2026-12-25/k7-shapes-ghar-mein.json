@@ -1,0 +1,86 @@
+{
+  "brand": "chhotugyaani",
+  "id": "k7-shapes-ghar-mein",
+  "pillar": "Ginti ka Jaadu",
+  "cover_title": "घर में छुपे Shapes!\n*Circle Triangle*",
+  "cover_art": [
+    "🔵",
+    "🔺"
+  ],
+  "hook": {
+    "art": [
+      "🔍"
+    ],
+    "show": "Chhotu का *Shape Hunt*!",
+    "say": "बच्चों, आज Chhotu घर में खेल रहा है... Shape Hunt! चलो उसके साथ ढूँढें!"
+  },
+  "scenes": [
+    {
+      "art": [
+        "🫓",
+        "⭕"
+      ],
+      "show": "गोल-गोल रोटी\n= *Circle*",
+      "say": "रसोई में मम्मी ने बनाई गोल-गोल रोटी। ये है, Circle!",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🥟",
+        "🔺"
+      ],
+      "show": "समोसा = *Triangle*\nतीन कोने!",
+      "say": "और ये समोसा! इसके तीन कोने हैं। ये है, Triangle!",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🚪"
+      ],
+      "show": "दरवाज़ा = *Rectangle*",
+      "say": "और ये बड़ा सा दरवाज़ा। लंबा-लंबा... ये है, Rectangle!",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🎲",
+        "🟥"
+      ],
+      "show": "डिब्बे का हर side\n= *Square*",
+      "say": "और ये ludo का पासा! इसकी हर तरफ़ चार बराबर किनारे। ये है, Square!",
+      "tag": "Kahani"
+    }
+  ],
+  "learning": {
+    "art": [
+      "🔵",
+      "🔺",
+      "🟥"
+    ],
+    "show": "*Circle* = गोल\n*Triangle* = 3 कोने\n*Square* = 4 बराबर किनारे",
+    "say": "आज का ज्ञान: Circle गोल होता है, Triangle में तीन कोने, और Square में चार बराबर किनारे होते हैं। शाबाश!",
+    "tag": "Aaj ka Gyaan"
+  },
+  "cta": {
+    "art": [
+      "⭐"
+    ],
+    "show": "रोज़ एक नई कहानी\n*@chhotu.gyaani*",
+    "say": "कहानी अच्छी लगी ना? Follow कीजिए, कल फिर मिलेंगे। ढेर सारा प्यार!"
+  },
+  "caption": "घर में छुपे Shapes ढूँढो! 🔵🔺🟥\nLearn Circle, Triangle, Rectangle and Square with a fun shape hunt.\n\nआज का ज्ञान: Circle गोल • Triangle = 3 कोने • Square = 4 बराबर किनारे\n\nबच्चे से पूछिए: \"आपके कमरे में कौन सा shape है?\" 👇\n\n(AI voiceover)",
+  "hashtags": [
+    "#shapesforkids",
+    "#mathsforkids",
+    "#preschoollearning",
+    "#kidsstories",
+    "#hindistories",
+    "#kidslearning",
+    "#hindikahani",
+    "#parentingindia",
+    "#chhotugyaani"
+  ],
+  "fact_check": [
+    "Shape definitions correct; a die's faces are squares; samosa approximated as triangle."
+  ]
+}

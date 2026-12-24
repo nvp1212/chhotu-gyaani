@@ -1,0 +1,84 @@
+{
+  "brand": "chhotugyaani",
+  "id": "k9-gullak-need-want",
+  "pillar": "Gullak Gyaan",
+  "cover_title": "Need या Want?\nChhotu की *Gullak*",
+  "cover_art": [
+    "🐷",
+    "🪙"
+  ],
+  "hook": {
+    "art": [
+      "🐷"
+    ],
+    "show": "Chhotu की *gullak*\nमें क्या है?",
+    "say": "बच्चों, Chhotu के पास है एक प्यारी सी गुल्लक। उसमें वो रोज़ एक सिक्का डालता है!"
+  },
+  "scenes": [
+    {
+      "art": [
+        "🚗",
+        "✨"
+      ],
+      "show": "Chhotu को चाहिए\nनई *toy car*!",
+      "say": "दुकान में Chhotu ने एक चमचमाती toy car देखी। उसका मन किया, अभी ले लूँ!",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "👟",
+        "🕳️"
+      ],
+      "show": "पर उसके school *shoes*\nफट गए थे",
+      "say": "पर तभी Chhotu ने देखा, उसके school के जूते तो फट गए थे।",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "🤔"
+      ],
+      "show": "*Need* या *Want*?",
+      "say": "Chhotu ने सोचा... जूते तो school के लिए ज़रूरी हैं। Car तो बस मन की इच्छा है।",
+      "tag": "Kahani"
+    },
+    {
+      "art": [
+        "👟",
+        "🐷"
+      ],
+      "show": "पहले *shoes*,\ncar के लिए फिर *save*!",
+      "say": "तो पहले जूते लिए, और car के लिए फिर से गुल्लक में बचत शुरू! कितना समझदार है ना Chhotu?",
+      "tag": "Kahani"
+    }
+  ],
+  "learning": {
+    "art": [
+      "🪙"
+    ],
+    "show": "*Need* = ज़रूरत\n*Want* = इच्छा",
+    "say": "आज का ज्ञान: जो ज़रूरी है, वो है Need। जो बस मन करे, वो है Want। पहले Need, फिर Want!",
+    "tag": "Aaj ka Gyaan"
+  },
+  "cta": {
+    "art": [
+      "⭐"
+    ],
+    "show": "रोज़ एक नई कहानी\n*@chhotu.gyaani*",
+    "say": "कहानी अच्छी लगी ना? Follow कीजिए, कल फिर मिलेंगे। ढेर सारा प्यार!"
+  },
+  "caption": "Need या Want? Chhotu की गुल्लक की कहानी 🐷🪙\nTeach kids saving and needs vs wants.\n\nआज का ज्ञान: Need = ज़रूरत, Want = इच्छा\n\nबच्चे से पूछिए: \"आपकी गुल्लक में किसके लिए बचत है?\" 👇\n\n(AI voiceover)",
+  "hashtags": [
+    "#moneyforkids",
+    "#savingmoney",
+    "#financialliteracy",
+    "#kidsstories",
+    "#hindistories",
+    "#kidslearning",
+    "#hindikahani",
+    "#parentingindia",
+    "#chhotugyaani"
+  ],
+  "fact_check": [
+    "Basic needs-vs-wants concept used in early financial literacy."
+  ]
+}
