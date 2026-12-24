@@ -9,7 +9,7 @@ on:
     - cron: "30 3 * * 1"    # Mon 09:00 IST weekly report
   workflow_dispatch:
     inputs:
-      job: {description: "preview | publish | report", required: true, default: preview}
+      job: {description: "preview | publish | report | export", required: true, default: preview}
       story: {description: "for preview: path to a story JSON", required: false,
               default: "content-kids/2026-12-07/k1-baadal-ki-yatra.json"}
 
@@ -52,6 +52,19 @@ jobs:
         with:
           name: preview
           path: content-kids/**/reel.mp4
+      - name: Export queued videos as public release files (for YouTube via Metricool)
+        if: steps.pick.outputs.job == 'export'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view media >/dev/null 2>&1 || gh release create media --title "Chhotu Gyaani videos" --notes "Rendered episodes for scheduling."
+          for f in $(python3 -c "import csv; [print(r['reel_id']) for r in csv.DictReader(open('calendar.csv')) if r['status']=='ready']"); do
+            j=$(ls content-kids/*/"$f".json | head -1)
+            python3 engine/make_reel.py "$j"
+            d="${j%.json}"
+            cp "$d/reel.mp4" "/tmp/$f.mp4"; cp "$d/cover.jpg" "/tmp/$f.jpg"
+            gh release upload media "/tmp/$f.mp4" "/tmp/$f.jpg" --clobber
+          done
       - name: Publish due stories
         if: steps.pick.outputs.job == 'publish'
         run: cd engine && python3 publish_instagram.py due
@@ -59,7 +72,7 @@ jobs:
         if: steps.pick.outputs.job == 'report' && env.KIDS_IG_USER_ID != ''
         run: cd engine && IG_USER_ID=$KIDS_IG_USER_ID IG_ACCESS_TOKEN=$KIDS_IG_ACCESS_TOKEN python3 weekly_report.py
       - name: Save state
-        if: steps.pick.outputs.job != 'preview'
+        if: steps.pick.outputs.job != 'preview' && steps.pick.outputs.job != 'export'
         run: |
           git config user.name "chhotu-gyaani-bot"
           git config user.email "chhotu-gyaani-bot@users.noreply.github.com"
